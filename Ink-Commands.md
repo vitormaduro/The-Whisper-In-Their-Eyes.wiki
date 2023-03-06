@@ -38,3 +38,8 @@ Shows the sprite corresponding to the `spriteId` belonging to the character corr
 **Syntax**: `sfx <tag>`
 
 Plays the sound effect corresponding to the informed `tag`
+
+***
+
+### Edit the Font
+Godot has support for BBCode, a markup language used to edit parts of a text box. See [this link](https://docs.godotengine.org/en/stable/tutorials/ui/bbcode_in_richtextlabel.html) for a complete list of available options
