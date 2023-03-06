@@ -31,3 +31,10 @@ Stops playing the current song (if any)
 Shows the sprite corresponding to the `spriteId` belonging to the character corresponding to the `characterId` at the defined position.
 
 > Example: `>> sprite kaede smiling left` will show the `smiling` sprite from the character `kaede` at the left position
+
+***
+
+### Play Sound Effect
+**Syntax**: `sfx <tag>`
+
+Plays the sound effect corresponding to the informed `tag`
