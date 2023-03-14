@@ -43,3 +43,17 @@ Plays the sound effect corresponding to the informed `tag`
 
 ### Edit the Font
 Godot has support for BBCode, a markup language used to edit parts of a text box. See [this link](https://docs.godotengine.org/en/stable/tutorials/ui/bbcode_in_richtextlabel.html) for a complete list of available options
+
+***
+
+### Clear All Text
+**Syntax**: `clear_text`
+
+Clears all text on-screen
+
+***
+
+### Clear All Sprites
+**Syntax**: `clear_sprites`
+
+Clears all sprites from the Stage
